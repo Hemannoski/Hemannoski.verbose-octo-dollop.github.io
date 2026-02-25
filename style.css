@@ -1,0 +1,259 @@
+/* GENERAL */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: white;
+}
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+p {
+  color: #E5E7EB;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* TRANSITION */
+
+a{
+  transition: all 300ms ease;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  gap: 25rem;
+  align-items: center;
+  height: 20vh;
+  background-color: rgb(255, 255, 255);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  font-size: 1.5rem;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+a:hover {
+  color: grey;
+  text-decoration: underline;
+  text-underline-offset: 1rem;
+  text-decoration-color: rgb(181, 181, 181);
+}
+
+
+.logo:hover {
+  cursor: pointer;
+}
+
+
+/* SECTION HERO */
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url(bg.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 2800px;
+  padding: 2rem;
+}
+
+.hero-content .hero-title{
+  color: #E5E7EB;
+  text-transform: uppercase;
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-content .hero-subtitle {
+  color: #E5E7EB;
+  text-transform: uppercase;
+  font-size: 1.8rem;
+  margin-bottom: 3rem;
+  font-weight: 300;
+  text-overflow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.section-title{
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+
+
+/* MA VEILLE */
+
+.centre-interet-card{
+  border: 5px solid #0F172A;
+  cursor: pointer;
+}
+
+
+section {
+  box-sizing: border-box;
+  min-height: fit-content;
+  max-width: 100%;
+  height: 80vh;
+  background-color: #C72C48;
+}
+
+#ma_passion {
+  padding: 2rem;
+  display: block;
+}
+
+h1 {
+  text-transform: uppercase;
+  font-size: 2.8rem;
+  padding: .7rem 0;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  color: #0F172A;
+  text-align: center;
+}
+
+.passion-details .passion_text{
+  font-size: 20px;
+  font-weight: 400;
+  padding-bottom: .5rem;
+}  
+
+.div-passion-img {
+  width: 500px;
+  height: 358px;
+  float: left;
+  margin: 0 20px 20px 0;
+}
+
+.div-passion-img img{
+  max-width: 500px;
+  height: 358px;
+  float: left;
+  margin: 0 20px 20px 0;
+}
+
+/* Comme float sort l’élément du flux normal, il faut nettoyer le float */
+.div-passion::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* ma fenetre modal ici */
+
+/* Overlay sombre */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal */
+.modal {
+  background-color: #0F172A;
+  width: 80%;
+  max-width: 900px;
+  padding: 2rem;
+  border-radius: 10px;
+  position: relative;
+  font-family: poppins, sans-serif;
+}
+
+/* Title */
+.modal-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #C72C48;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+/* Bouton fermeture */
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Contenu */
+.modal-content {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+/* Image */
+.modal-image img {
+  width: 250px;
+  height: 375px;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .modal-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .modal-image img {
+    width: 100%;
+  }
+}
+
+/* fin de ma fenetre modal */
+
+/* FOOTER SECTION */
+
+footer {
+  height: 13vh;
+  background-color: white;
+}
+
+footer p {
+  text-align: center;
+  padding-top: 30px;
+  color: #0F172A;
+}
+

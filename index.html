@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ma Veille Technologique</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- ma navbar -->
+  <nav id="desktop-nav">
+    <div class="logo">
+      <img src="logo.png" alt="Logo de ma veille technologique" class="img">
+    </div>
+  </nav>
+
+  <!-- ma landing page -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">la veille technologique en live!</h1>
+      <p class="hero-subtitle">gargez les yeux ouverts. Surtout, ne les fermés pas.</p>
+    </div>
+  </section>
+  
+
+
+  <!-- ma veille ici -->
+  <section class="section-passion" id="passion">
+
+    <!-- 1er Thème la technologie -->
+    <div class="centre-interet-card">
+      <h1 class="title">la technologie web</h1>
+      <div class="ma_passion">
+        <div class="div-passion-img">
+          <img src="tech_web.jpg" alt="la technologie web" />
+        </div>
+        <div class="passion-details">
+          <p class="passion_text">
+            La technologie web désigne l’ensemble des outils, protocoles, langages et standards qui permettent de créer, publier, transmettre et afficher des contenus sur le World Wide Web (le Web). Elle englobe tout ce qui permet à un navigateur (comme Chrome, Firefox, Safari) d’afficher une page web qui peut être interactive, dynamique ou statique.
+          </p>
+          <p class="passion_text">
+            Client (navigateur) envoie une requête HTTP vers un serveur.
+            Serveur traite la requête et renvoie des fichiers (HTML, CSS, JS, images).
+            Navigateur interprète ces fichiers, assemble le rendu et l’affiche à l’utilisateur.
+          </p>
+
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 2ième Thème l'Ordinateur -->
+    <div class="centre-interet-card child1">
+      <h1 class="title">langage de programmation web</h1>
+      <div class="ma_passion">
+        <div class="div-passion-img">
+          <img src="program_web.jpg" alt="programmation web" />
+        </div>
+        <div class="passion-details">
+          <p class="passion_text">
+            Un langage de programmation web est un langage conçu ou utilisé pour développer des applications accessibles via un navigateur web ou via Internet.
+          </p>
+
+          <p class="passion_text">
+            Côté client (Frontend) 
+            JavaScript : interactions, animations, événements utilisateur
+          </p>
+          <p class="passion_text">
+            Côté serveur (Backend) 
+            PHP : traitement de données, gestion de bases de données
+            Python : développement web avec frameworks comme Django ou Flask
+            Node.js : JavaScript côté serveur pour des applications temps réel
+          </p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 7ième Thème le super ordinateur -->
+    <div class="centre-interet-card">
+      <h1 class="title">langage de programmation mobile</h1>
+      <div class="ma_passion">
+        <div class="div-passion-img">
+          <img src="program_mobile.jpg" alt="la programmation mobile" />
+        </div>
+        <div class="passion-details">
+          <p class="passion_text">
+            La programmation mobile est une technologie complète qui permet de concevoir des applications optimisées pour les appareils mobiles, en utilisant des langages et frameworks adaptés aux contraintes matérielles et logicielles.
+            Quelques exemples :
+            Swift : langage de programmation d’Apple pour iOS, macOS, watchOS et tvOS.
+            Kotlin : langage de programmation moderne pour Android, développé par JetBrains.
+            React Native : framework JavaScript pour créer des applications mobiles multiplateformes (iOS et
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <button class="modal-close">&times;</button>
+
+      <h2 class="modal-title"></h2>
+
+      <div class="modal-content">
+        <div class="modal-image">
+          <img src="" alt="" />
+        </div>
+
+        <div class="modal-description"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- le pieds de page -->
+  <footer>
+    <p>Copyright &#169; 2026 Appo Héman. Tous Droits Réversés.</p>
+  </footer>
+
+  <!-- mon script javascript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
